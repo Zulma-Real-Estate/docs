@@ -9,9 +9,9 @@ export const PARTS = [
     name: "Today",
     image: "today",
     rows: [
-      { icon: "calendar", title: "Today", line: "Alerts, late to-dos and what's next", href: "/today/overview" },
-      { icon: "list-checks", title: "To-dos and supplies", line: "What to do, and what to buy for it", href: "/my-home/todos-and-supplies" },
-      { icon: "compass", title: "Get around Zulma", line: "The menu, the dock and search", href: "/get-started/getting-around" },
+      { icon: "calendar", title: "Today", line: "What needs you, and what's next", href: "/today/overview" },
+      { icon: "flame", title: "Add your systems", line: "Your furnace, water heater and roof", href: "/my-home/add-your-furnace" },
+      { icon: "compass", title: "Get around Zulma", line: "The menu, the top bar and search", href: "/get-started/getting-around" },
     ],
   },
   {
@@ -20,7 +20,7 @@ export const PARTS = [
     rows: [
       { icon: "house", title: "Set up your home", line: "Address, rooms, systems and documents", href: "/my-home/set-up-your-home" },
       { icon: "image", title: "Add rooms and photos", line: "Name each space and add photos", href: "/my-home/add-rooms-and-photos" },
-      { icon: "wallet", title: "Track home costs", line: "Log what your home costs you", href: "/my-home/track-home-costs" },
+      { icon: "wallet", title: "Track home costs", line: "What your home costs you", href: "/my-home/track-home-costs" },
     ],
   },
   {
@@ -47,7 +47,7 @@ export const PARTS = [
     rows: [
       { icon: "archive", title: "Keepsafe", line: "Invoices that join your home's history", href: "/keepsafe/what-is-keepsafe" },
       { icon: "file-text", title: "Store receipts and warranties", line: "Keep them on Documents in My Home", href: "/my-home/store-a-receipt-or-warranty" },
-      { icon: "book-open", title: "Log work done", line: "Keep a record of what was done", href: "/my-home/log-work-done" },
+      { icon: "inbox", title: "Quotes and messages", line: "Read, reply and answer a quote", href: "/inbox/quotes-and-messages" },
     ],
   },
 ];
@@ -144,8 +144,8 @@ export const Parts = () => {
     <Card title="Zulma+ and plans" icon="badge-check" iconType="light" href="/plans/overview" cta="3 articles">
       What Zulma+ adds and costs
     </Card>
-    <Card title="Account and privacy" icon="circle-user" iconType="light" href="/account/overview" cta="6 articles">
-      Sharing, settings and your data
+    <Card title="Account and privacy" icon="circle-user" iconType="light" href="/account/overview" cta="5 articles">
+      Settings, alerts and your data
     </Card>
     </Columns>
   </div>

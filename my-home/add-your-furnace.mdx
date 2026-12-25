@@ -2,12 +2,12 @@
 title: "Add your systems"
 sidebarTitle: "Systems"
 keywords: ["furnace age", "water heater age", "roof age", "how old is my furnace", "home systems", "appliance warranty", "service reminder", "replacement cost", "scan label"]
-description: "In My Home, open Systems and select Add a system. Choose the kind, like a furnace, and add the year it went in. Zulma shows how many years it has left on a typical life."
+description: "In My Home, open Systems and select Add a system. Choose the kind, like a furnace, and add when it was installed. Zulma shows how many years it likely has left."
 ---
 
 import { Shot } from '/snippets/shot.jsx';
 
-Systems are the big working parts of your home: furnace, water heater, roof, appliances. Give each one its age, and Zulma shows where it sits in a typical life, so two replacements due in the same year never surprise you.
+Systems are the big working parts of your home: furnace, water heater, roof, appliances. Give each one its age, and Zulma shows how many years it likely has left, so two replacements due in the same year never surprise you.
 
 <Shot name="systems" alt="Systems in My Home: each system placed by the years it has left, the full list as cards, and what is due to be replaced" />
 
@@ -19,64 +19,64 @@ Systems are the big working parts of your home: furnace, water heater, roof, app
   <Step title="Open Systems">
     Open **My Home**, then **Systems**, and select **Add a system**.
   </Step>
-  <Step title="Choose which one">
-    Pick a tile: furnace, boiler, air conditioning, water heater, air exchanger, sump pump, roof, eavestroughs, garage door, washer, dryer, dishwasher, stove, septic system or well pump. For anything else, choose **Something else**.
+  <Step title="Name it and choose its kind">
+    Enter a **Name**, then choose its **Kind**, like furnace, water heater, roof or dishwasher. For anything else, choose **Something else**.
   </Step>
-  <Step title="Add its age">
-    Under **Age**, enter the **Year it went in**, like 2014. If you don't know it, choose **Or roughly how old it is**: under 5 years, and so on up to over 15.
+  <Step title="Add what you know about it">
+    Under **About**, add the **Brand**, **Model**, **Serial**, when it was **Installed**, its **Cost to replace**, and whether it is **Owned or rented**.
   </Step>
-  <Step title="Add service and details">
-    Add **Last serviced** and a **Service rhythm**, like once a year. Under **Details**, add the **Brand**, **Model**, **Warranty ends** and **Rented from**, if it is a rental.
+  <Step title="Add its service">
+    Under **Service**, add the **Last service**, **How often** it needs one and its **Warranty to** date.
   </Step>
   <Step title="Save">
     Select **Add**.
   </Step>
 </Steps>
 
-## What each system shows
+<Tip>
+  **Suggested** lists systems your home likely has but you haven't added yet, like a garage door. Select one to add it.
+</Tip>
 
-| On the card | What it means |
+## What the page shows
+
+| Part | What it shows |
 | --- | --- |
-| Years left, typically | The years left on the usual life of that kind, like "5 to 10" |
-| The bar | How far through that life it is |
-| Service | When it is due for routine service, or **No routine service for this kind** |
-| Replacing it | Your own figure for what replacing it would cost, never a Zulma estimate |
+| The top | Each system placed by the years it has left: **Aging**, **Soon**, **Ahead**, **Later** and **Distant** |
+| All systems | The full list, as **Cards**, a **Table**, a **Gallery** or by **Health** |
+| To replace | What is due to be replaced in the time you pick, and what you expect it to cost |
+| Next service | What is due for service, soonest first |
 
-Ages are measured against the trade's typical service life. They are not a prediction about your system.
+Years left are measured against how long that kind usually lasts. They are not a prediction about your system.
+
+## Log a service
+
+Under **Next service**, select **Log a service** beside the system. You can also open the system's menu and select **Log a service**. Set the **Last service** date, then select **Save**. Zulma works out the next one from **How often**.
 
 ## Scan its label
 
-Owners and co-owners can select **Scan its label** on a system and take one photo of its rating plate. Zu reads the label and shows what it found, like the brand, model and the year its serial number says it was made. Tick what is right and select **Save**. Nothing is stored until you save, and reading a label uses one AI use.
-
-<Tip>
-  Under **This home probably also has**, Zulma lists systems your home likely has but you haven't added. Select **+** to add one.
-</Tip>
-
-## Keep the service date current
-
-When you [log work](/my-home/log-work-done) on Activity, pick the system under **Which system was it?** Systems then shows that date as its last service.
+Open a system and select **Scan its label**, then take one photo of its rating plate. Zu reads the label and shows what it found, like the brand and model. Tick what is right and select **Save**. Nothing is saved until you do, and reading a label uses one AI use.
 
 ## Common questions
 
 ### How do I find out how old my furnace is?
 
-Look for the year on the rating plate inside the furnace door, or use **Scan its label**. If you can't find it, choose a rough age.
+Look for the year on the rating plate inside the furnace door, or use **Scan its label**.
 
-### Where does the age show?
+### Where else does the age show?
 
-On the system's card in Systems, and on the system ages line on [Today](/today/overview).
+On the system ages part of [Today](/today/overview).
 
-### Is the replacement cost an estimate?
+### Is the cost to replace an estimate?
 
 No. It is a figure you enter yourself. Zulma does not estimate it.
 
 ## What to read next
 
 <Columns cols={2}>
-  <Card title="Work done" icon="book-open" iconType="light" href="/my-home/log-work-done" horizontal>
-    Log a service against a system
-  </Card>
   <Card title="Receipts and warranties" icon="file-text" iconType="light" href="/my-home/store-a-receipt-or-warranty" horizontal>
     Keep its warranty with the home
+  </Card>
+  <Card title="From a job" icon="link" iconType="light" href="/plans-and-projects/turn-a-job-into-a-project" horizontal>
+    Plan its replacement
   </Card>
 </Columns>

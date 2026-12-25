@@ -18,7 +18,7 @@ Guides for the Zulma home app.
 
 - [Get started with Zulma](https://help.zulma.ca/introduction.md): Zulma is a free home app for homeowners in Canada. Keep your home's record, plan projects, find local businesses and keep every invoice in one place.
 - [Create an account](https://help.zulma.ca/get-started/create-an-account.md): Create a free Zulma account at app.zulma.ca/signup with Google, Apple, or your name, email and a password. Then sign in the same way, or with an emailed link.
-- [Get around Zulma](https://help.zulma.ca/get-started/getting-around.md): On a computer, Zulma's menu sits on the left. On a phone, a dock of shortcuts sits at the bottom. Search, your homes, alerts and your account are in the bar at the top.
+- [Get around Zulma](https://help.zulma.ca/get-started/getting-around.md): On a computer, Zulma's menu sits on the left. On a phone, a bar of five shortcuts sits at the bottom. Search, your homes, alerts and your account are in the bar at the top.
 - [FAQ](https://help.zulma.ca/get-started/faq.md): Short answers about Zulma: the phone app, where it works, what it costs, booking, who makes it, and your data.
 
 ### Today
@@ -27,20 +27,16 @@ Guides for the Zulma home app.
 
 ### My Home
 
-- [My Home](https://help.zulma.ca/my-home/overview.md): My Home is your home's record in Zulma: its rooms, systems, the work done on it, what it cost, its papers, to-dos, supplies, weather, pets and ways in.
-- [Set up your home](https://help.zulma.ca/my-home/set-up-your-home.md): Add your home's address on Today, then fill in its 7 key details: kind of home, year built, size, bedrooms, bathrooms, what you paid and a photo. Nothing is required.
-- [Add rooms and photos](https://help.zulma.ca/my-home/add-rooms-and-photos.md): In My Home, open Spaces and select Add a space. Name the room, add photos, and note its flooring, special surfaces and anything to avoid. Each space keeps the work done in it.
-- [Add your systems](https://help.zulma.ca/my-home/add-your-furnace.md): In My Home, open Systems and select Add a system. Choose the kind, like a furnace, and add the year it went in. Zulma shows how many years it has left on a typical life.
-- [Log work done](https://help.zulma.ca/my-home/log-work-done.md): In My Home, open Activity and select Log something. Write what was done, who did it, when and where, choose the kind of work, and attach the receipt. Each room keeps its own history.
+- [My Home](https://help.zulma.ca/my-home/overview.md): My Home is your home's record in Zulma: what you plan to do, its rooms, its systems and their ages, what it costs and its papers.
+- [Set up your home](https://help.zulma.ca/my-home/set-up-your-home.md): Add your home's address, then fill in its 7 key details: kind of home, year built, size, bedrooms, bathrooms, what you paid and a photo.
+- [Add rooms and photos](https://help.zulma.ca/my-home/add-rooms-and-photos.md): In My Home, open Spaces and select New. Name the room, add photos, leave a note for your Pro, and say what its floor and surfaces are made of.
+- [Add your systems](https://help.zulma.ca/my-home/add-your-furnace.md): In My Home, open Systems and select Add a system. Choose the kind, like a furnace, and add when it was installed. Zulma shows how many years it likely has left.
 - [Track home costs](https://help.zulma.ca/my-home/track-home-costs.md): In My Home, open Money to see what your home costs: spending by period and kind, regular costs like property tax and insurance, and every payment. Only owners and co-owners see Money.
-- [Store receipts and warranties](https://help.zulma.ca/my-home/store-a-receipt-or-warranty.md): In My Home, open Documents, select Add, then Upload a file. Name it, say what kind it is and whether it goes with the home if you sell. Warranties ending in the next 60 days are listed under Ending soon.
-- [To-dos and supplies](https://help.zulma.ca/my-home/todos-and-supplies.md): In My Home, To-dos holds the jobs you mean to get to, sorted by when they're due. Supplies tracks the things that run out, like furnace filters and batteries, and says when each is due again.
-- [Weather](https://help.zulma.ca/my-home/weather.md): In My Home, Weather shows the forecast and Environment Canada alerts for your home, step-by-step guides for a power cut, water in the basement, an ice storm or a snowstorm, a 15-item kit and help nearby.
-- [Pets and access](https://help.zulma.ca/my-home/pets-and-access.md): In My Home, Pets keeps the animals that live at home and what a visitor should know about them. Access keeps door codes, lockboxes and keys, hidden until someone who can edit the home asks to see them.
+- [Store receipts and warranties](https://help.zulma.ca/my-home/store-a-receipt-or-warranty.md): In My Home, open Documents and select Add. Name the file, choose its kind and say what it is for. Warranties and insurance about to end are listed under Ending soon.
 
 ### Plans and Projects
 
-- [Plans and Projects](https://help.zulma.ca/plans-and-projects/overview.md): Plan in My Home lists every project for your home: what is next, when each one lands and what the house costs this year. A project can stay private on your plan or be published so businesses can quote it.
+- [Plans and Projects](https://help.zulma.ca/plans-and-projects/overview.md): Plan in My Home holds every project for your home: when each one lands, the quotes waiting on you and what you spent this year. A project can stay private or be published so businesses can quote it.
 - [Start a project](https://help.zulma.ca/plans-and-projects/start-a-project.md): Select Start a project on Today or on your Plan. Name the work, add photos, say what needs doing, then Save as draft to keep it on your plan or Publish to get quotes.
 - [Turn a job into a project](https://help.zulma.ca/plans-and-projects/turn-a-job-into-a-project.md): Start a project from wherever the job shows up in Zulma: a room in Spaces, a system that is due, a template, a business on Atlas or one in your Favourites. The project opens already filled in.
 - [Use a template](https://help.zulma.ca/plans-and-projects/use-a-template.md): A template is a ready-made set of projects for one goal, like Move the water away or Ready for winter. Open Templates, choose one and select Use this template to put its projects on your plan.
@@ -78,9 +74,8 @@ Guides for the Zulma home app.
 
 ### Account and privacy
 
-- [Account and privacy](https://help.zulma.ca/account/overview.md): Your Zulma account holds your homes, your settings and your data. Share a home with family or a business, choose what Zulma tells you about, get a copy of your data or delete your account. Your notes, access codes and money are never shared with a business.
-- [Share your home](https://help.zulma.ca/account/share-your-home.md): In My Home, open Sharing. Invite a person as a Co-owner, Helper, Family or Viewer, or share the parts of your home you pick with a business for as long as you choose. Your notes, access codes and money are never shared with a business.
-- [Settings](https://help.zulma.ca/account/settings.md): In Zulma, open Settings to choose light or dark, what Zulma tells you about and whether by push, email or text, marketing emails, AI reading of your documents, and to sign out on every device. Your own details are under You.
+- [Account and privacy](https://help.zulma.ca/account/overview.md): Your Zulma account holds your details, your settings and your data. Choose what Zulma tells you about, manage Zulma+, get a copy of your data or delete your account.
+- [Settings](https://help.zulma.ca/account/settings.md): In Zulma, open Settings to change your name and phone, manage Zulma+, choose light or dark, pick your alerts by email or push, turn AI reading on or off, and sign out on every device.
 - [Download your data](https://help.zulma.ca/account/download-your-data.md): In Zulma, open Settings and select Download my data. It opens an email to hello@zulma.ca asking for a copy of your bookings and account. Send it from the email on your account, and Zulma sends the copy to you.
 - [Delete your account](https://help.zulma.ca/account/delete-your-account.md): In Zulma, open Settings and select Delete my account, then Yes, delete my account. Your account closes at once. Sign back in within 30 days to cancel. After 30 days your personal information is permanently anonymized. Receipts are kept for 7 years, as the CRA requires.
 - [Contact Zulma](https://help.zulma.ca/account/contact-zulma.md): Email Zulma at hello@zulma.ca from the email on your account, so Zulma can find it. What to write for a copy of your data, deleting your account, changing your email or help with a booking.
