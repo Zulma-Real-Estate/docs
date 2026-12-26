@@ -9,43 +9,49 @@ import { Shot } from '/snippets/shot.jsx';
 
 Money shows what your home actually costs, one payment and one bill at a time.
 
-<Shot name="money" alt="Money in My Home: spending this year against last year, where it went by kind, and regular costs" />
+<Shot name="money" alt="Money in My Home: spending this year against last year, where it went by kind, payments, and regular costs" />
 
 ## What the page shows
 
 | Part | What it shows |
 | --- | --- |
-| Spending | What was spent over 3 months, 6 months or a whole year, drawn against the same time last year |
-| Where it went | The share by kind, like property tax, insurance, cleaning, repairs, inspections and maintenance |
-| Regular costs | Bills that come round, with how often, what each one costs and the total this year |
-| Payments | Every payment, with the date, kind, who it went to and the amount. Sort and filter the list. |
+| Spent this year | Each month, drawn against last year. Select **Period** to see another year, or the last 3 or 6 months. |
+| By kind | The share that went to property tax, insurance, cleaning, repairs and more |
+| Payments | Every payment, with its kind, who it went to, the date and the amount. Filter, sort or search the list. |
+| Equity | What you paid, what is still owed and the difference |
+| Regular costs | Bills that come round, and what they add up to in a year |
+| Paid to | Who you paid the most |
 
-## Log a one-off cost
+## Add a payment
 
 <Steps>
   <Step title="Open Money">
-    Open **My Home**, then **Money**, and select **Log a cost**.
+    Open **My Home**, then **Money**. In **Payments**, select **New**.
   </Step>
   <Step title="Describe it">
-    Add what was done, when, who did it and **What it cost**.
+    Under **What was done**, write it the way you would say it, like "Furnace serviced". Choose its **Kind**.
+  </Step>
+  <Step title="Add the amount">
+    Enter the **Amount**, who it was **Paid to** and the **Date**.
   </Step>
   <Step title="Attach the receipt">
-    Add the receipt if you have it, then select **Log it**. The entry also joins [Activity](/my-home/log-work-done).
+    Select **Add receipt** if you have it, then select **Add**.
   </Step>
 </Steps>
 
 ## Add a regular cost
 
-For a bill that comes back, like property tax, insurance, utilities, the mortgage or rent:
+For a bill that comes back, like property tax, insurance, utilities or the mortgage:
 
-1. Under **Regular costs**, select **Add a regular cost**.
-2. Choose **What it is**, and name it if you like.
-3. Enter what it costs **Each time** and **How often**: a month, a quarter or a year.
-4. Add when it started, and when it ended if it has.
-5. Save it.
+1. Beside **Regular costs**, select **Add**.
+2. Choose its **Kind**, and give it a **Name** if you like.
+3. Enter what it costs **Each time** and **How often**: every month, every 3 months or once a year.
+4. Add **Since** when you have paid it, then save it.
+
+A regular cost counts as it comes round, so you don't need to add each payment.
 
 <Note>
-  You choose whether the mortgage counts in your total. Select **Count the mortgage in the total** or **Leave the mortgage out of the total**.
+  You choose whether the mortgage counts. Beside **Mortgage**, select **Count the mortgage in the total**. Until you do, it reads **Kept out**.
 </Note>
 
 ## Shortcuts
@@ -53,22 +59,22 @@ For a bill that comes back, like property tax, insurance, utilities, the mortgag
 | Shortcut | What it does |
 | --- | --- |
 | Export spending | Every cost between two dates, as a spreadsheet. Free, for any dates. |
-| Tax Handover | One year's costs and receipts in one file, to hand to your accountant. Nothing is sent anywhere. |
+| Tax Handover | One year's costs and receipts together, to hand to your accountant. Nothing is sent anywhere. |
 | Receipts | Opens your receipts in [Documents](/my-home/store-a-receipt-or-warranty) |
 
 ## Common questions
 
 ### Who can see Money?
 
-Only the home's owners and co-owners. Others you share the home with see the rest of My Home.
+Only the home's owners and co-owners.
 
 ### Can I get my home costs as a spreadsheet?
 
-Yes. Select **Export spending**, choose the two dates and download it. It is free.
+Yes. Select **Export spending**, choose the two dates and select **Download**. It is free.
 
 ### Does Zulma send my costs to the tax office?
 
-No. Tax Handover makes a file for you. You decide who gets it.
+No. You decide who gets your Tax Handover.
 
 ## What to read next
 
@@ -76,7 +82,7 @@ No. Tax Handover makes a file for you. You decide who gets it.
   <Card title="Receipts and warranties" icon="file-text" iconType="light" href="/my-home/store-a-receipt-or-warranty" horizontal>
     Keep the paper behind every cost
   </Card>
-  <Card title="Work done" icon="book-open" iconType="light" href="/my-home/log-work-done" horizontal>
-    The record behind the money
+  <Card title="Plans and Projects" icon="clipboard-list" iconType="light" href="/plans-and-projects/overview" horizontal>
+    Plan what the home needs next
   </Card>
 </Columns>
